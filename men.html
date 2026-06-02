@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothify - Men</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="nav">
+                <img src="images-removebg-preview.png" alt="Clothify Logo" class="img">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="men.html" class="active">MEN</a></li>
+                    <li><a href="women.html">WOMEN</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                </ul>
+            </div>
+        </header>
+        <div class="text">
+            <h1>MEN'S COLLECTION</h1>
+            <p>Explore our latest styles for men</p>
+        </div>
+
+        <div class="filter-section">
+            <button class="filter-btn active-btn" onclick="filterProducts('all', this)">ALL</button>
+            <button class="filter-btn" onclick="filterProducts('tops', this)">SHIRTS</button>
+            <button class="filter-btn" onclick="filterProducts('pants', this)">PANTS</button>
+            <button class="filter-btn" onclick="filterProducts('jackets', this)">JACKETS</button>
+        </div>
+        <div class="cart-msg" id="cart-msg"></div>
+
+        <div class="products-grid" id="products-grid">
+            <div class="product-card" data-category="tops">
+                <span class="offer">40% OFF</span>
+                <img src="https://i0.wp.com/lapetitealice.com/wp-content/uploads/M-TO-NAT-G160-5IJW-SS23-1.jpg?w=800&ssl=1"
+                    alt="Beach Shirt" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">BEACH SHIRT</p>
+                    <p class="product-price">1200 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Beach Shirt')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="tops">
+                <span class="offer">30% OFF</span>
+                <img src="https://i0.wp.com/lapetitealice.com/wp-content/uploads/M-TO-PET-G160-K7TT-SS23-1.jpg?w=800&ssl=1"
+                    alt="Shirt Pete" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">SHIRT PETE</p>
+                    <p class="product-price">1500 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Shirt Pete')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="tops">
+                <span class="offer">25% OFF</span>
+                <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400" alt="Polo Shirt"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">POLO SHIRT</p>
+                    <p class="product-price">900 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Polo Shirt')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="tops">
+                <div class="product-info" style="padding-top: 10px;"></div>
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSsximiI3dqb_Fhc99KGbBp-SEv6WsbVEur223dGd6tnxWHOoZcOUwNDqBdW3b58DqJDs68tvVwmw_-qC2TUz2PNJfwbA003yClOwjH-CViyfyGgY7iZ4OIjg&usqp=CAc" alt="Linen Shirt" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">LINEN SHIRT</p>
+                    <p class="product-price">1100 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Linen Shirt')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="tops">
+                <span class="offer">20% OFF</span>
+                <img src="https://i.etsystatic.com/32836336/r/il/d59b40/4618041348/il_570xN.4618041348_5zn2.jpg" alt="Graphic Tee" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">GRAPHIC TEE</p>
+                    <p class="product-price">750 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Graphic Tee')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="tops">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWG_tu_KhQBjpDEDWmdfGv216a5fP21zOAOA&s" alt="Oversized Tee"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, TOPS</p>
+                    <p class="product-name">OVERSIZED TEE</p>
+                    <p class="product-price">850 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Oversized Tee')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <img src="https://uspoloassn.in/cdn/shop/files/1_6c2c7ef3-7e92-4d96-8b4c-301bad6112fd.jpg"
+                    alt="Plated Pants" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">PLATED PANTS</p>
+                    <p class="product-price">2500 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Plated Pants')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_XYcvhPccKEbByojmCK6ujbTCdaG4olK9lg&s" alt="Slim Pants"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">SLIM FIT PANTS</p>
+                    <p class="product-price">1800 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Slim Fit Pants')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <span class="offer">10% OFF</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNvmK2UDEruhLTNsP1FQ6iAzZJ5aSxH0qzRg&s" alt="Cargo Pants" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">CARGO PANTS</p>
+                    <p class="product-price">2200 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Cargo Pants')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPagC98qr6qholGugQq6MQV-PseMr_BYbuWg&s" alt="Classic Chinos" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">CLASSIC CHINOS</p>
+                    <p class="product-price">1950 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Classic Chinos')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <span class="offer">15% OFF</span>
+                <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/34161259/2025/5/26/8feb1066-5639-4e6c-a8f5-b0871ae57d681748266679858-Maniac-Mens-Striped-Cotton-Baggy-Fit-Track-Pants-25617482666-1.jpg" alt="Track Pants" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">TRACK PANTS</p>
+                    <p class="product-price">1400 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Track Pants')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="pants">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVCxJN6kRdHiTXc6ZH3aDMV_BBFksSwHth0g&s" alt="Wide Leg Pants"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, PANTS</p>
+                    <p class="product-name">WIDE LEG PANTS</p>
+                    <p class="product-price">2100 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Wide Leg Pants')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="jackets">
+                <span class="offer">15% OFF</span>
+                <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRucmY5TWbxPfmx3z4Zn3hnjQW5m4wbNXySzSkJG7vNW7hPqyy-b2FpzoU2Eks_paXzYv5LzfyZb4OlZiKB_YVtum2cR8pJQuQEkWL9k4RtBex3ulhP8t5TjxwUJnlU3KkVVVNgPMA&usqp=CAc" alt="Casual Jacket"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, JACKETS</p>
+                    <p class="product-name">CASUAL JACKET</p>
+                    <p class="product-price">3200 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Casual Jacket')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="jackets">
+                <span class="offer">20% OFF</span>
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSBvyscA6BNduo4CM8In9d3gWgAps_MU6RpjQAO5vrLNWsoy7TVSbSz2lz2cAIkQ0Nf38AIRfWFmH3mqfEbqIuVTIMbLzLPo4otome0VkKyFUYj-MZkHcpCM4DfVzb_kH_tmGMnHTAB8A&usqp=CAc" alt="Denim Jacket" class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, JACKETS</p>
+                    <p class="product-name">DENIM JACKET</p>
+                    <p class="product-price">2800 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Denim Jacket')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="jackets">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS5RojxB8TZmdlAVwZyG57UG1H5l8QB0QT2HTtDUboc6G2Xmv_OCIvtNEBIiVaaEjgHna-DqBHTNSdfnCiEqC1cVdKmtaIDQSp6E_7Gk58J0WVwlh1Un3XtMi0A&usqp=CAc" alt="Bomber Jacket"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, JACKETS</p>
+                    <p class="product-name">BOMBER JACKET</p>
+                    <p class="product-price">3500 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Bomber Jacket')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="jackets">
+                <span class="offer">25% OFF</span>
+                <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQVUFRDeqAchwvMfGiFqjlkhozyEKpDsChh-0Sn6tuJWM3HeikgWAEOjJFowjzlHcQ0uMYMrVS_adxQVfGYkUnRtWuO0M84_fDRSI7HU1vBf5dKAY8UZRZkXQ4V2zDnAZfHAO4J2w&usqp=CAc" alt="Puffer Jacket"
+                    class="product-img">
+                <div class="product-info">
+                    <p class="category">MEN, JACKETS</p>
+                    <p class="product-name">PUFFER JACKET</p>
+                    <p class="product-price">3100 $</p>
+                    <button class="add-cart-btn" onclick="addToCart('Puffer Jacket')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>CLIENT SERVICES</h3>
+                <p><a href="about.html">Contact</a></p>
+                <p>Shipping & Handling</p>
+                <p>Returns & Exchanges</p>
+                <p>Terms & Conditions</p>
+                <p>Privacy Policy</p>
+            </div>
+            <div class="footer-box">
+                <h3>ABOUT US</h3>
+                <p><a href="about.html">Our Story</a></p>
+                <p>Our Commitment</p>
+                <p>What Our Customers Say</p>
+            </div>
+            <div class="footer-box">
+                <h3>FOLLOW ALONG</h3>
+                <!-- From Uiverse.io by david-mohseni --> 
+<ul class="wrapper">
+  <li class="icon facebook">
+    <span class="tooltip">Facebook</span>
+    <svg
+      viewBox="0 0 320 512"
+      height="1.2em"
+      fill="currentColor"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"
+      ></path>
+    </svg>
+  </li>
+  <li class="icon twitter">
+    <span class="tooltip">Twitter</span>
+    <svg
+      height="1.8em"
+      fill="currentColor"
+      viewBox="0 0 48 48"
+      xmlns="http://www.w3.org/2000/svg"
+      class="twitter"
+    >
+      <path
+        d="M42,12.429c-1.323,0.586-2.746,0.977-4.247,1.162c1.526-0.906,2.7-2.351,3.251-4.058c-1.428,0.837-3.01,1.452-4.693,1.776C34.967,9.884,33.05,9,30.926,9c-4.08,0-7.387,3.278-7.387,7.32c0,0.572,0.067,1.129,0.193,1.67c-6.138-0.308-11.582-3.226-15.224-7.654c-0.64,1.082-1,2.349-1,3.686c0,2.541,1.301,4.778,3.285,6.096c-1.211-0.037-2.351-0.374-3.349-0.914c0,0.022,0,0.055,0,0.086c0,3.551,2.547,6.508,5.923,7.181c-0.617,0.169-1.269,0.263-1.941,0.263c-0.477,0-0.942-0.054-1.392-0.135c0.94,2.902,3.667,5.023,6.898,5.086c-2.528,1.96-5.712,3.134-9.174,3.134c-0.598,0-1.183-0.034-1.761-0.104C9.268,36.786,13.152,38,17.321,38c13.585,0,21.017-11.156,21.017-20.834c0-0.317-0.01-0.633-0.025-0.945C39.763,15.197,41.013,13.905,42,12.429"
+      ></path>
+    </svg>
+  </li>
+  <li class="icon instagram">
+    <span class="tooltip">Instagram</span>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      height="1.2em"
+      fill="currentColor"
+      class="bi bi-instagram"
+      viewBox="0 0 16 16"
+    >
+      <path
+        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"
+      ></path>
+    </svg>
+  </li>
+</ul>
+
+                <input type="email" placeholder="Email">
+                <button>Sign up</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function filterProducts(category, clickedButton) {
+            let cards = document.querySelectorAll('.product-card');
+            for(let i = 0; i < cards.length; i++) {
+                let cardCategory = cards[i].getAttribute('data-category');
+                if(category === 'all' || cardCategory === category) {
+                    cards[i].style.display = 'block';  
+                } else {
+                    cards[i].style.display = 'none';   
+                }
+            }
+            let allButtons = document.querySelectorAll('.filter-btn');
+            for(let i = 0; i < allButtons.length; i++) {
+                allButtons[i].classList.remove('active-btn');
+            }
+            clickedButton.classList.add('active-btn');
+        }
+        function addToCart(name) {
+            let msg = document.getElementById('cart-msg');
+            msg.innerText = name + " added!";
+            msg.style.display = "block";
+            setTimeout(function() {
+                msg.style.display = "none";
+            }, 5000);
+        }
+    </script>
+    <link rel="stylesheet" href="men.css">
+</body>
+
+</html>
